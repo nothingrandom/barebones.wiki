@@ -1,1 +1,1 @@
-Welcome to the barebonesio wiki!
+Welcome to the barebones.io wiki!
